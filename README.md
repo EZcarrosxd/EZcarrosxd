@@ -1,40 +1,44 @@
-<h1 align="center">Hola 👋, soy Carlos</h1>
-<h3 align="center">Estudiante de Ciencias de la Computación</h3>
+<h1 align="center">Hi 👋, I'm Carlos</h1>
+<h3 align="center">Computer Science Student</h3>
 
-## 🛠️ Tecnologías
+## 🛠️ Technologies
 
-**Lenguajes**
+**Languages**
 
 <img src="https://skillicons.dev/icons?i=python,cpp,js,html,rust" alt="Python, C++, JavaScript, HTML, Rust" />
 
-**Bases de datos**
+**Databases**
 
 <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="MySQL, MongoDB" />
 
-**Con lo que creo mis apps**
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=docker" alt="Docker" />
+
+**What I build my apps with**
 
 <img src="https://img.shields.io/badge/Google%20Antigravity-4285F4?style=plastic&logo=google&logoColor=white" height="40" alt="Google Antigravity" />&nbsp;<img src="https://img.shields.io/badge/DeepSeek%20Harness-4D6BFE?style=plastic&logo=deepseek&logoColor=white" height="40" alt="DeepSeek Harness" />
 
 ## ⚽ Hobbies
 
-- Jugar fútbol, de mediapunta
-- Leer
-- Probar modpacks de Minecraft con mis amigos, sobre todo de creación e ingeniería
-- Crear las apps que voy necesitando
+- Playing football
+- Reading
+- Trying out Minecraft modpacks with my friends, especially building and engineering ones
+- Building apps I come up with
 
-## 💻 Proyectos destacados
+## 💻 Featured Projects
 
-- [**Análisis de redes eléctricas**](https://github.com/EZcarrosxd/ComplejidadAlgoritmTB1): aplicación web que dibuja una red georreferenciada y calcula el cableado mínimo con Kruskal y Prim (trabajo en equipo)
-- [**FastRoute**](https://github.com/aleon30/Matematica-Computacional): app de escritorio en Python para hallar el camino mínimo con Dijkstra (trabajo en equipo; hice la interfaz, las matrices y el paso a paso)
+- [**Electrical Network Analysis**](https://github.com/EZcarrosxd/ComplejidadAlgoritmTB1): web application that draws a georeferenced network and calculates minimum cabling using Kruskal and Prim (team project)
+- [**FastRoute**](https://github.com/aleon30/Matematica-Computacional): Python desktop app to find the shortest path using Dijkstra (team project; I built the interface, the matrices, and the step-by-step view)
 
-## 📖 En mi mesa
+## 📖 On My Desk
 
 <p align="center">
-  <img src="assets/libro.svg" width="600" alt="Libro que estoy leyendo y autores favoritos">
+  <img src="assets/libro.svg" width="600" alt="Book I'm reading and favorite authors">
 </p>
 
-## 📊 Línea de tiempo
+## 📊 Timeline
 
 <p align="center">
-  <img src="assets/timeline.svg" width="100%" alt="Líneas de código por trimestre">
+  <img src="assets/timeline.svg" width="100%" alt="Lines of code per quarter">
 </p>
