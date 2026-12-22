@@ -1,0 +1,32 @@
+name: Actualizar perfil
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 11 * * 1" # lunes, 06:00 en Lima
+  push:
+    branches: [main]
+    paths: ["libro.json", "scripts/**", ".github/workflows/perfil.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install matplotlib
+      - run: python scripts/generar_libro.py
+      - run: python scripts/generar_timeline.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet || (git commit -m "Actualiza tarjetas del perfil" && git push)
